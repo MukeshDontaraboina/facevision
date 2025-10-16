@@ -16,3 +16,4 @@ dataset.zip
 .idea/
 .vscode/
 
+encodings*.pickle
