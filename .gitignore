@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Face encodings & datasets
+encodings.pickle
+dataset/
+dataset.zip
+
+# OS & IDE files
+.DS_Store
+.idea/
+.vscode/
+
